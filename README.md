@@ -38,7 +38,7 @@ Led a 15 person team that shipped three apps for 20,000+ students, all on time w
 Product Backlog Owner for a five person team, writing and ranking user stories across three sprints.
 
 **AESB at CSULB**<br>
-Lead a seven member board, work with the Dean on student needs, and secured $5,000 for the Order of the Engineer ceremony.
+Lead a seven member board, work with the Dean on student needs, and I'm organizing the Order of the Engineer graduation ceremony for 150+ students.
 
 </td>
 </tr>
