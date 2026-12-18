@@ -25,7 +25,7 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <img src="assets/rocket.gif" width="100%" alt="Rocket liftoff">
 
 ### Stratos ground control
@@ -33,7 +33,7 @@ The MATLAB app that runs valves and servos and streams live pressure data for ou
 
 <img src="https://img.shields.io/badge/MATLAB-App%20Designer-FF4F9A?style=flat-square&labelColor=0D1117"> <img src="https://img.shields.io/badge/LabJack-T7-FF4F9A?style=flat-square&labelColor=0D1117">
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <img src="assets/receipt.gif" width="100%" alt="Gift receipt printing">
 
 ### [GIFTED](https://github.com/jmatinyan/gifted-app)
@@ -41,23 +41,13 @@ Tell it who the gift is for, the occasion, the vibe and your budget, and it prin
 
 <img src="https://img.shields.io/badge/SwiftUI-iOS%2017-FF4F9A?style=flat-square&logo=swift&logoColor=FF4F9A&labelColor=0D1117"> <img src="https://img.shields.io/badge/Supabase-Auth-FF4F9A?style=flat-square&logo=supabase&logoColor=FF4F9A&labelColor=0D1117"> <img src="https://img.shields.io/badge/Claude-API-FF4F9A?style=flat-square&labelColor=0D1117">
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <img src="assets/planner.gif" width="100%" alt="Checklist ticking off">
 
 ### [RISE](https://github.com/StudyAbove/RISE)
 A student planner that pulls Canvas assignments through a Chrome extension and uses AI to rank what to do first. I owned the product backlog for our five-person team.
 
 <img src="https://img.shields.io/badge/React%20Native-Expo-FF4F9A?style=flat-square&logo=react&logoColor=FF4F9A&labelColor=0D1117"> <img src="https://img.shields.io/badge/Chrome-Extension-FF4F9A?style=flat-square&logo=googlechrome&logoColor=FF4F9A&labelColor=0D1117"> <img src="https://img.shields.io/badge/Canvas-API-FF4F9A?style=flat-square&labelColor=0D1117">
-</td>
-<td width="50%" valign="top">
-<img src="assets/focus.gif" width="100%" alt="Keyboard focus moving across buttons">
-
-### [Weather.gov accessibility demo](https://github.com/jmatinyan/weather-accessibility-demo)
-A working page that shows WCAG fixes in action, from keyboard friendly radar controls to clearer alert links.
-
-<img src="https://img.shields.io/badge/HTML-CSS-FF4F9A?style=flat-square&logo=html5&logoColor=FF4F9A&labelColor=0D1117"> <img src="https://img.shields.io/badge/JavaScript-ES6-FF4F9A?style=flat-square&logo=javascript&logoColor=FF4F9A&labelColor=0D1117"> <img src="https://img.shields.io/badge/WCAG-2.1-FF4F9A?style=flat-square&labelColor=0D1117">
 </td>
 </tr>
 </table>
