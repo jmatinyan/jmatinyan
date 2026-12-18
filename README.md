@@ -68,8 +68,6 @@ A student planner that pulls Canvas assignments through a Chrome extension and u
 
 ---
 
-## `$ cat stack.txt`
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,swift,ts,js,java,cpp,c,cs,matlab&perline=9&theme=dark" alt="Languages">
   <br>
@@ -80,6 +78,6 @@ A student planner that pulls Canvas assignments through a Chrome extension and u
 
 ## `$ uptime --off-the-clock`
 
-I build custom keyboards and PCs, play soccer, and I'm working on a tiny cyberdeck hidden inside a vintage Dior powder compact.
+When I'm not in class, I'm building apps just for fun.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:FF4F9A,50:7A1E5C,100:0D1117&section=footer" width="100%" alt="">
